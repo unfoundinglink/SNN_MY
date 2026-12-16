@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-# 设置渐变条的宽度和高度（可自定义）
+# 设置渐变条的宽度和高度
 width = 512  # 宽度（像素）
 height = 100  # 高度（像素）
 
